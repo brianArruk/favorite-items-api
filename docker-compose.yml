@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:15.4
+    container_name: favorites_db
+    restart: always
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: favorites
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  api:
+    build: .
+    container_name: favorites_api
+    restart: always
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    volumes:
+      - .:/app
+    environment:
+      DATABASE_URL: postgresql+psycopg2://user:password@db:5432/favorites
+
+volumes:
+  postgres_data:
