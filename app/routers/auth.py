@@ -5,12 +5,10 @@ from app.utils.auth import create_access_token, decode_token
 from dotenv import load_dotenv
 import os
 
-# Carregar variáveis do .env
 load_dotenv()
 
 router = APIRouter(prefix="/auth", tags=["Auth"])
 
-# Pegando valores do .env (com fallback caso não existam)
 CLIENT_ID = os.getenv("CLIENT_ID", "clientXX")
 CLIENT_SECRET = os.getenv("CLIENT_SECRET", "secretXX")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", 10))

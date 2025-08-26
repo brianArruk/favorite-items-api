@@ -11,20 +11,16 @@ router = APIRouter(prefix="/favorites", tags=["Favorites"])
 
 FAKESTORE_API = "https://fakestoreapi.com/products"
 
-# Cache simples em memória (dict)
 cache = {"products": None, "timestamp": 0}
 CACHE_TTL = 60 * 5
 
-
-# função para adicionar produto nos favoritos
 @router.post("/{client_id}")
 def add_favorite(client_id: int, fav: schemas.FavoriteCreate, db: Session = Depends(get_db), client=Depends(get_current_client)):
-    # verificação se cliente existe
+    
     client = db.query(models.Customer).filter(models.Customer.id == client_id).first()
     if not client:
         raise HTTPException(status_code=404, detail="Cliente não encontrado")
 
-    # verificação se produto existe na base da API externa
     resp = httpx.get(f"{FAKESTORE_API}/{fav.product_id}")
     if resp.status_code != 200:
         raise HTTPException(status_code=404, detail="Produto não encontrado na API externa")
