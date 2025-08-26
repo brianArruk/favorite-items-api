@@ -1,0 +1,395 @@
+{
+	"info": {
+		"_postman_id": "2f595d1a-4a89-4d9d-9424-66f2d9cd848c",
+		"name": "favorite-items-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31519619"
+	},
+	"item": [
+		{
+			"name": "Customers",
+			"item": [
+				{
+					"name": "Get All",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/customers/",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"customers",
+								""
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8000/customers/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\"name\":\"João Silva\"}'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Create",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Brian teste\",\r\n    \"email\": \"brianteste22@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/customers/",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"customers",
+								""
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8000/customers/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\"name\":\"João Silva\"}'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Get By Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/customers/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"customers",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8000/customers/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\"name\":\"João Silva\"}'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Update one",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Brian Teste\",\r\n    \"email\": \"brianarruk@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/customers/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"customers",
+								"1"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8000/customers/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\"name\":\"João Silva\"}'\r\n"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE1Mjg5Nn0.SJdHa2EfxdyHo0Ou0FVjcZnSL_ZvYKeSR7zkrhS332A",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/customers/2",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"customers",
+								"2"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8000/customers/1 \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\"name\":\"João Silva\"}'\r\n"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Favorites",
+			"item": [
+				{
+					"name": "Add Favorite",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"product_id\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/favorites/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"favorites",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Favorites",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE2MzEyOH0.16t-7GScoeGWVee8I_xLRD-BOVY-F4XSaTEDJDqneDo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/favorites/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"favorites",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Favorite",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjbGllbnRYWCIsImV4cCI6MTc1NjE1Mjg5Nn0.SJdHa2EfxdyHo0Ou0FVjcZnSL_ZvYKeSR7zkrhS332A",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/favorites/1/1",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"favorites",
+								"1",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Token",
+			"item": [
+				{
+					"name": "Token",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": [
+								{
+									"key": "password",
+									"value": "secretXX",
+									"type": "string"
+								},
+								{
+									"key": "username",
+									"value": "clientXX",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/auth/token",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"auth",
+								"token"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
